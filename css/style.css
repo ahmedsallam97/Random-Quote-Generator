@@ -1,0 +1,56 @@
+body {
+  font-family: "Impact", Haettenschweiler, "Arial Narrow Bold", sans-serif;
+
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  padding: 30px;
+  text-align: center;
+  width: 90%;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 5rem;
+  font-weight: 700;
+}
+#pressMe {
+  font-size: 2.5rem;
+  font-family: "Times New Roman", Times, serif;
+}
+
+#quote {
+  font-size: 3rem;
+  margin: 15px 0;
+  font-family: "Times New Roman", Times, serif;
+}
+
+#author {
+  font-size: 1rem;
+  color: black;
+  margin-bottom: 20px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+button {
+  background: rgb(3, 23, 136);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 10rem;
+  height: 3.125rem;
+  margin: 20px 0;
+}
+
+button:hover {
+  background: #023b79;
+}
